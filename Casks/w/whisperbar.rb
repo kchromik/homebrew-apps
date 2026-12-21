@@ -1,6 +1,6 @@
 cask "whisperbar" do
-  version "2.2.0"
-  sha256 "2cc8917a8dc1acf4ecd9bb1592c29d386a92a97fa6f652d9c938474e98ce18a5"
+  version "2.2.1"
+  sha256 "719656ea049b2a55285835b09c005f2ca441cf53209b7aa9b5eb5cd3dc9f1498"
 
   url "https://github.com/kchromik/shoutflow-releases/releases/download/v#{version}/WhisperBar-#{version}.dmg"
   name "WhisperBar"
